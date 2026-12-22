@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shaikh Musaib</h1>
-<h3 align="center">Data Engineer | Data Analyst | Turning Raw Data into Reliable Pipelines & Real Insights</h3>
+<h3 align="center">Data Engineer | ETL/ELT Engineer | Building Scalable Cloud Pipelines & Lakehouse Architectures</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/sk-musaib313"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -11,55 +11,49 @@
 
 ### 🚀 About Me
 
-I'm a **Data Engineer** with hands-on experience designing and optimizing **ELT/ETL pipelines** and modern **lakehouse architectures**. I hold **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** and **Fabric Analytics Engineer Associate (DP-600)** certifications, and I work daily across **Microsoft Fabric, Snowflake, dbt, and SQL/Python** to move raw data into governed, analytics-ready models.
+I'm a **Data Engineer** specializing in designing, building, and optimizing **ETL/ELT pipelines**, **cloud data warehouses**, and modern **lakehouse architectures**. I hold **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** and **Fabric Analytics Engineer Associate (DP-600)** certifications, and I work daily across **Microsoft Fabric, Snowflake, dbt, Python, and SQL** to engineer governed, production-grade data platforms.
 
-I care about building pipelines that are **fast, tested, and trustworthy** — not just ones that run once. Whether it's cutting query runtimes by 35%, trimming compute costs by 25%, or hitting 99.9% deployment reliability with CI/CD, I like measuring the impact of the systems I build. On the analytics side, I turn that clean data into dashboards and KPIs that stakeholders actually use to make decisions.
+I focus on building data systems that are **fast, tested, and resilient** — not just scripts that run once. Whether it's cutting query runtimes by 35%, trimming warehouse compute costs by 25%, or maintaining 99.9% deployment reliability with CI/CD and automated data quality checks, I measure my work by pipeline performance and reliability.
 
-Currently based in India, actively open to **Data Engineer / Junior Engineer** roles where I can keep building production-grade data platforms.
+Currently based in India and open to **Data Engineer / ETL Engineer** roles focused on scalable cloud data infrastructure.
 
 ---
 
-### 🛠️ Skills & Tools
+### 🛠️ Tech Stack & Engineering Tools
 
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-**Data Warehouses & Platforms**
+**Data Warehouses, Lakes & Databases**
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**ETL / ELT & Orchestration**
+**ETL / ELT, Processing & Orchestration**
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
-**Cloud**
+**Cloud Platforms**
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-**DevOps & Infra**
+**DevOps, IaC & CI/CD**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Analytics & Visualization**
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Data Quality & Governance**
-`Great Expectations` · `dbt Tests` · `Microsoft Purview` · `Data Lineage & Observability`
+**Data Modeling, Quality & Governance**
+`Medallion Architecture (Bronze/Silver/Gold)` · `Star & Snowflake Schema` · `SCD Type 2` · `Delta Lake` · `Great Expectations` · `dbt Tests` · `Microsoft Purview` · `Data Lineage & Observability`
 
 ---
 
@@ -73,50 +67,41 @@ Currently based in India, actively open to **Data Engineer / Junior Engineer** r
 | Python 101 for Data Science | IBM / CognitiveClass.ai | Jul 2026 |
 | Programming Fundamentals using Python (Part 1 & 2) | Infosys Springboard | 2023 |
 | Object-Oriented Programming using Python | Infosys Springboard | 2023 |
-| Programming using Java | Infosys Springboard | 2023 |
-| Projects in Java | Infosys Springboard | 2023 |
-| Generative AI Fundamentals & Prompt Engineering | Infosys Springboard | — |
+| Programming using Java & Projects in Java | Infosys Springboard | 2023 |
 | Unix / Linux | Microsoft | — |
-| Business English | Infosys Springboard | 2022 |
 
 > 📄 Full resume available on request or via [LinkedIn](https://linkedin.com/in/sk-musaib313).
 
 ---
 
-### 💼 Featured Projects
+### 💼 Featured Data Engineering Projects
 
 #### 🏗️ Microsoft Fabric Enterprise Lakehouse Platform
-`Microsoft Fabric` `Dataflow Gen2` `Synapse DW` `Delta Lake` `Power BI`
-- Automated raw-data ingestion into OneLake using Azure Data Factory and Dataflow Gen2, boosting ingestion reliability by 35%.
-- Built an optimized Star Schema on Delta Parquet storage, connected to Power BI via Direct Lake for sub-second reporting with zero data duplication.
+`Microsoft Fabric` `OneLake` `Azure Data Factory` `Dataflow Gen2` `Synapse DW` `Delta Lake`
+- Automated raw-data ingestion from heterogeneous operational sources into OneLake using Azure Data Factory and Dataflow Gen2, boosting ingestion reliability by 35%.
+- Implemented a Medallion Architecture (Bronze → Silver → Gold) on Delta Parquet storage with an optimized Star Schema, enabling sub-second Direct Lake queries with zero data duplication.
 
 #### ❄️ Athena Multi-Tenant dbt Mesh Platform
 `dbt Core` `Snowflake` `AWS` `Terraform` `CI/CD`
-- Designed a two-repo dbt Mesh framework with Terraform-based automated client workspace provisioning.
-- Delivered governed, production-safe deployments with a 99.9% success rate.
+- Designed a two-repo dbt Mesh framework with Terraform-based automated client workspace provisioning and state-isolated dev/prod environments.
+- Standardized multi-source CRM ingestion into a Unified Data Model (UDM) with governed, production-safe CI/CD deployments achieving a 99.9% success rate.
 
-#### 📊 E-Commerce Customer Churn & Sales Analytics Dashboard
-`Python` `SQL` `Power BI` `Excel`
-- Analyzed 500,000+ retail transaction records to identify churn drivers and purchasing patterns.
-- Built RFM (Recency, Frequency, Monetary) scoring pipelines to segment customers into 5 behavioral groups.
+#### ⚙️ Automated dbt Pipeline & Data Quality Monitoring System
+`Python` `dbt CLI` `GitHub Actions` `SQL` `Slack Webhooks`
+- Architected an automated pipeline monitoring framework that validates schema assertions and data freshness SLAs across production tables.
+- Integrated real-time Slack alerting on test failures and anomalies, significantly reducing Mean Time to Detect (MTTD) pipeline incidents.
 
-#### 📈 Automated Financial Performance & Executive Reporting Platform
-`PostgreSQL` `Power Query` `Tableau` `Excel`
-- Consolidated multi-source financial data into a centralized PostgreSQL database with clean staging views.
-- Cut report cycle time from 3 days to under 2 hours with automated Tableau/Excel dashboards.
-
-> 🔧 More projects (End-to-End ETL Pipeline, PySpark Processing, Airflow Orchestration, Snowflake Data Warehouse) in progress — check my pinned repos!
+> 🔧 More projects (End-to-End ETL Pipeline, PySpark Batch Processing, Airflow Orchestration, Snowflake Warehouse Optimization) in progress — check my pinned repos!
 
 ---
 
-### 🤝 Soft Skills
+### 🤝 Engineering Mindset
 
-- 🗣️ Clear technical communication — translating data findings into business decisions for cross-functional stakeholders
-- 🧩 Strong problem-solving and root-cause analysis mindset
-- 📐 Detail-oriented with a focus on data quality and reliability
-- 🤝 Collaborative — comfortable working across engineering, analytics, and business teams
-- 📚 Fast, self-directed learner — continuously picking up new platforms and tools
-- ⏱️ Ownership-driven — reduces manual effort through automation wherever possible
+- 📐 **Reliability-first:** Focused on idempotent pipelines, automated testing, and strict data quality SLAs
+- 🧩 **Root-cause problem solving:** Methodical debugging across distributed systems, SQL query plans, and orchestration logs
+- ⏱️ **Automation-driven:** Eliminating manual operational toil through IaC, CI/CD, and reusable pipeline templates
+- 🤝 **Cross-team collaboration:** Partnering effectively with platform, DevOps, and downstream data consumers
+- 📚 **Continuous learner:** Actively adopting modern cloud data stack tools and lakehouse best practices
 
 ---
 
@@ -140,4 +125,4 @@ Currently based in India, actively open to **Data Engineer / Junior Engineer** r
   <a href="mailto:shaikhmusaib3620@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<p align="center"><i>Open to Data Engineer / Junior Engineer opportunities — always happy to talk pipelines, dbt, Fabric, or Snowflake!</i></p>
+<p align="center"><i>Open to Data Engineer / ETL Engineer opportunities — always happy to talk pipelines, dbt, Fabric, or Snowflake!</i></p>
