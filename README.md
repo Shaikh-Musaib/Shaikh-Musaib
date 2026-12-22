@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-I'm a **Data Engineer** specializing in designing, building, and optimizing **ETL/ELT pipelines**, **cloud data warehouses**, and modern **lakehouse architectures**. I hold **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** and **Fabric Analytics Engineer Associate (DP-600)** certifications, and I work daily across **Microsoft Fabric, Snowflake, dbt, Python, and SQL** to engineer governed, production-grade data platforms.
+I'm a **Data Engineer** specializing in designing, building, and optimizing **ETL/ELT pipelines**, **cloud data warehouses**, and modern **lakehouse architectures**. I hold the **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** certification and work daily across **Microsoft Fabric, Snowflake, dbt, Python, and SQL** to engineer governed, production-grade data platforms.
 
 I focus on building data systems that are **fast, tested, and resilient** — not just scripts that run once. Whether it's cutting query runtimes by 35%, trimming warehouse compute costs by 25%, or maintaining 99.9% deployment reliability with CI/CD and automated data quality checks, I measure my work by pipeline performance and reliability.
 
@@ -62,9 +62,7 @@ Currently based in India and open to **Data Engineer / ETL Engineer** roles focu
 | Certification | Issuer | Earned |
 |---|---|---|
 | 🏅 Microsoft Certified: Fabric Data Engineer Associate (DP-700) | Microsoft | Aug 2026 |
-| 🏅 Microsoft Certified: Fabric Analytics Engineer Associate (DP-600) | Microsoft | Aug 2026 |
 | dbt Fundamentals Certification | dbt Labs | — |
-| Python 101 for Data Science | IBM / CognitiveClass.ai | Jul 2026 |
 | Programming Fundamentals using Python (Part 1 & 2) | Infosys Springboard | 2023 |
 | Object-Oriented Programming using Python | Infosys Springboard | 2023 |
 | Programming using Java & Projects in Java | Infosys Springboard | 2023 |
@@ -79,7 +77,7 @@ Currently based in India and open to **Data Engineer / ETL Engineer** roles focu
 #### 🏗️ Microsoft Fabric Enterprise Lakehouse Platform
 `Microsoft Fabric` `OneLake` `Azure Data Factory` `Dataflow Gen2` `Synapse DW` `Delta Lake`
 - Automated raw-data ingestion from heterogeneous operational sources into OneLake using Azure Data Factory and Dataflow Gen2, boosting ingestion reliability by 35%.
-- Implemented a Medallion Architecture (Bronze → Silver → Gold) on Delta Parquet storage with an optimized Star Schema, enabling sub-second Direct Lake queries with zero data duplication.
+- Implemented a Medallion Architecture (Bronze → Silver → Gold) on Delta Parquet storage with an optimized Star Schema, enabling sub-second queries with zero data duplication.
 
 #### ❄️ Athena Multi-Tenant dbt Mesh Platform
 `dbt Core` `Snowflake` `AWS` `Terraform` `CI/CD`
@@ -100,7 +98,7 @@ Currently based in India and open to **Data Engineer / ETL Engineer** roles focu
 - 📐 **Reliability-first:** Focused on idempotent pipelines, automated testing, and strict data quality SLAs
 - 🧩 **Root-cause problem solving:** Methodical debugging across distributed systems, SQL query plans, and orchestration logs
 - ⏱️ **Automation-driven:** Eliminating manual operational toil through IaC, CI/CD, and reusable pipeline templates
-- 🤝 **Cross-team collaboration:** Partnering effectively with platform, DevOps, and downstream data consumers
+- 🤝 **Cross-team collaboration:** Partnering effectively with platform, DevOps, and downstream engineering teams
 - 📚 **Continuous learner:** Actively adopting modern cloud data stack tools and lakehouse best practices
 
 ---
